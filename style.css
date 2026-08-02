@@ -1,0 +1,155 @@
+h1{
+    font-size:35px;
+  line-height: 1.2;
+  margin: 9px 0 20px;
+}
+
+.section p:not(.section-tag) {
+  margin-bottom: 100px;
+}
+img{
+    width: 500px;
+    height: 300px;
+    display:block;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.text-link {
+  color: #b87400;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.about-card {
+  background: #093d70;
+  color: white;
+  padding: 40px;
+}
+
+.about-card .number {
+  color: #ffd26e;
+  font-size: 2.6rem;
+  font-weight: bold;
+}
+
+.about-card p {
+  margin-bottom: 0;
+}
+
+.about-card hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin: 24px 0;
+}
+
+.light-section {
+  background: #f4f8fb;
+}
+
+.center {
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 38px;
+}
+
+.card {
+  background: rgb(224, 202, 202);
+  border-bottom: 4px solid #83afe5;
+  box-shadow: 0 4px 16px rgba(99, 176, 249, 0.1);
+  padding: 30px;
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #093d70;
+  margin-bottom: 10px;
+}
+
+.facilities-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 35px;
+}
+
+.facilities-grid div {
+  background: #f2cf84;
+  font-size: 1.55rem;
+  padding: 20px;
+}
+
+.facilities-grid span {
+  color: #263b50;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.contact {
+  background: #e8ebed;
+  padding: 80px 0;
+}
+
+form {
+  background: white;
+  box-shadow: 0 4px 16px rgba(15, 44, 72, 0.1);
+  padding: 30px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 14px 0 5px;
+}
+
+input, textarea {
+  border: 1px solid #b7c6d3;
+  font: inherit;
+  padding: 11px;
+  width: 100%;
+}
+
+form .button {
+  margin-top: 20px;
+}
+
+footer {
+  background: #18036d;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+  .nav-bar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 24px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    justify-content: center;
+  }
+
+  .section{
+    min-height: 440px;
+    padding: 85px 0;
+  }
+
+  .two-column, .cards, .facilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section, .contact {
+    padding: 60px 0;
+  }
